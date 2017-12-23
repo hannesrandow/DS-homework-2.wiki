@@ -17,20 +17,20 @@ If you want to add more sudoku puzzles, do the following
 ___Nickname Dialog___
 User chooses a nickname to be used on the game.
 
-![Nickname Dialog](images/nickname_dialog.png)
+![Nickname Dialog](https://github.com/hannesrandow/DS-homework-2/blob/master/images/nickname_dialog.png)
 
 ___Server Address Dialog___
 User can put in server address or use one of the addresses found by the server discovery code.
  
-![Server Address Dialog](images/server_dialog.png)
+![Server Address Dialog](https://github.com/hannesrandow/DS-homework-2/blob/master/images/server_dialog.png)
 
 ___Games Dialog___
 User can create or selected of the available games.
 
-![Games Dialog](images/games_dialog.png)
+![Games Dialog](https://github.com/hannesrandow/DS-homework-2/blob/master/images/games_dialog.png)
 
 ___Game Play___
 Cells can be selected and new values inserted.
 
-![Game Play](images/gameplay.png)
+![Game Play](https://github.com/hannesrandow/DS-homework-2/blob/master/images/gameplay.png)
 
