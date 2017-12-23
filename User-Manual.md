@@ -14,3 +14,23 @@ If you want to add more sudoku puzzles, do the following
 - It is important that the solution has the same name, with _solution added to it
   - For example if the sudoku puzzle is stored in the file sudoku1.csv then the solution should be in the file sudoku1_solution.csv
 
+___Nickname Dialog___
+User chooses a nickname to be used on the game.
+
+![Nickname Dialog](images/nickname_dialog.png)
+
+___Server Address Dialog___
+User can put in server address or use one of the addresses found by the server discovery code.
+ 
+![Server Address Dialog](images/server_dialog.png)
+
+___Games Dialog___
+User can create or selected of the available games.
+
+![Games Dialog](images/games_dialog.png)
+
+___Game Play___
+Cells can be selected and new values inserted.
+
+![Game Play](images/gameplay.png)
+
