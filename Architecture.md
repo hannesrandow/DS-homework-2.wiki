@@ -20,7 +20,7 @@ We use this paradigm to handle client requests for following operations on the s
 
 As depicted in Fig. 2 we only use one RPC between server and clients. Every client uses same RPC. In order to be able to respond to clients in real-time we increase number of threads who read from the request thread on the server side.
 
-![](https://github.com/hannesrandow/DS-homework-2/blob/master/Architecture.png)
+![](https://github.com/hannesrandow/DS-homework-2/blob/master/images/Architecture.png)
 
 Figure 2 - Demonstration of usage of RabbitMQ in our Sudoku implementation
 
